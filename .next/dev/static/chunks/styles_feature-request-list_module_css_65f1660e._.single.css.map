@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/styles/feature-request-list.module.css"],"sourcesContent":[".container {\n    display: flex;\n    flex-direction: column;\n    gap: 15px;\n}\n\n.loading {\n    text-align: center;\n    padding: 20px;\n    color: #666;\n}\n\n.processingMessage {\n    text-align: center;\n    padding: 15px;\n    background-color: #fff3cd;\n    border: 1px solid #ffc107;\n    border-radius: 8px;\n    color: #856404;\n    font-weight: bold;\n}\n"],"names":[],"mappings":"AAAA;;;;;;AAMA;;;;;;AAMA"}}]
+}

@@ -1,0 +1,40 @@
+/* [project]/styles/results-panel.module.css [client] (css) */
+.results-panel-module__V6Qczq__panel {
+  background-color: #fff;
+  border: 2px solid #333;
+  border-radius: 8px;
+  margin-top: 20px;
+  padding: 25px;
+  box-shadow: 0 4px 20px #0000004d;
+}
+
+.results-panel-module__V6Qczq__panelTitle {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.results-panel-module__V6Qczq__section {
+  border-bottom: 1px solid #eee;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+}
+
+.results-panel-module__V6Qczq__section h3 {
+  color: #4a90d9;
+  margin-bottom: 10px;
+}
+
+.results-panel-module__V6Qczq__codeBlock {
+  white-space: pre-wrap;
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 12px;
+  font-family: monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-x: auto;
+}
+
+/*# sourceMappingURL=styles_results-panel_module_css_65f1660e._.single.css.map*/

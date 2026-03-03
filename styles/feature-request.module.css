@@ -1,0 +1,67 @@
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: #fafafa;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.ticketId {
+    font-family: monospace;
+    font-size: 13px;
+    color: #666;
+}
+
+.priority {
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.high {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.medium {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.title {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+}
+
+.description {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.processBtn {
+    padding: 8px 16px;
+    background-color: #4a90d9;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.processBtn:hover {
+    background-color: #357abd;
+}
+
+.processBtn:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}

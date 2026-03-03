@@ -1,0 +1,18 @@
+.layout {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.title {
+    text-align: center;
+    font-size: 28px;
+    margin: 10px 0 5px 0;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
